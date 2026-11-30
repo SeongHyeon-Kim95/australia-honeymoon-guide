@@ -1002,8 +1002,8 @@
         {tm:"14:30", mode:"bus", nm:"퀸 스트리트 몰 · 시티 보태닉 가든", mn:"퀸 스트리트 몰", q:"Queen Street Mall, Brisbane", x:455, y:300, dir:"r", ds:"백화점·브랜드 쇼핑 & 브리즈번 아케이드 · 강변 보태닉 가든 산책"},
         {tm:"16:00", mode:"walk", nm:"호텔 휴식", q:BNE_H, x:535, y:225, dup:1, ds:"짐 정리 · 수영장"},
         {tm:"17:45", mode:"ferry", nm:"시티캣 페리 선셋 & 야경 투어", mn:"시티캣 야경", q:"South Bank Ferry Terminal, Brisbane", x:365, y:535, dir:"r", hero:1, ds:"호텔 도보 5분 Howard Smith Wharves 또는 Riverside 선착장 승선(50센트) → 사우스뱅크·테네리프 등 강변 정류장을 오가며 2층 야외석에서 일몰(18:40)과 스토리 브리지·시티 야경 감상 (불림바 선착장은 12월 중순까지 공사 가능성 있어 제외)"},
-        {nomap:1, tm:"19:15", mode:"car", nm:"시내 스테이크하우스 디너 (변경 예정)", meal:"저녁", book:"미정 · 후보 3곳", ds:"변경 예정 — The Summit은 최근 후기가 아쉬워 빼고, 브리즈번 시내 스테이크하우스(Rothwell's · Walter's · Black Hide) 중에서 고르는 중(Fatcow는 12/15 저녁으로 확정) · 시티캣 하선(Riverside/North Quay) 후 도보·우버 이동"},
-        {tm:"20:45", mode:"car", nm:"시청 크리스마스 라이트 쇼", mn:"시청 라이트 쇼", q:"King George Square, Brisbane", x:395, y:330, dir:"l", hero:1, ds:"킹 조지 스퀘어 · 12월 4~24일 매일 19:30~자정, 15분마다 시청 외벽 프로젝션 쇼 (무료)"},
+        {tm:"19:30", mode:"walk", nm:"Mamak 브리즈번", mn:"Mamak", q:"Mamak, 89 Charlotte St, Brisbane", en:"Shop 7/89 Charlotte St, Brisbane City QLD 4000", x:412, y:372, dir:"b", meal:"저녁", book:"예약 없음 · 평일 대기 적음", ds:"Riverside 선착장에서 도보 5~7분 · 목 17:30~21:00 운영 (시드니보다 웨이팅 훨씬 적음) · 로티 차나이 & 치킨 사테 & 나시르막 · 식사 후 시청 라이트 쇼까지 도보 5분"},
+        {tm:"20:45", mode:"walk", nm:"시청 크리스마스 라이트 쇼", mn:"시청 라이트 쇼", q:"King George Square, Brisbane", x:395, y:330, dir:"l", hero:1, ds:"킹 조지 스퀘어 · 12월 4~24일 매일 19:30~자정, 15분마다 시청 외벽 프로젝션 쇼 (무료)"},
         {tm:"21:30", mode:"walk", nm:"호텔 복귀", q:BNE_H, x:535, y:225, dup:1, ds:"도보 15분 / 우버 5분"}
       ]
     },
@@ -1139,8 +1139,8 @@
       "14:30":["버스 약 10분","백화점·아케이드 쇼핑 · 강변 보태닉 가든 산책"],
       "16:00":["도보 10분","짐 정리 · 수영장"],
       "17:45":["도보 5분 · 시티캣 50센트","Howard Smith Wharves·Riverside 승선 → 사우스뱅크·테네리프 강변 순환 · 2층 야외석, 일몰 18:40"],
-      "19:15":["하선 후 도보·우버","시티캣 하선(Riverside/North Quay) → 시내 스테이크하우스(후보 3곳)"],
-      "20:45":["도보·우버 5분","12/4~24일 매일 19:30~자정, 15분마다 (무료)"],
+      "19:30":["Riverside 하선 후 도보 5~7분","Mamak 브리즈번 · 목 21:00 마감 · 평일 저녁 웨이팅 적음"],
+      "20:45":["도보 5분","12/4~24일 매일 19:30~자정, 15분마다 (무료)"],
       "21:30":["도보 15분 · 우버 5분","숙소 복귀"]
     },
     d5:{
@@ -1233,7 +1233,7 @@
     {c:"bne", tag:"Steakhouse · 예약확정", nm:"Fatcow on James St", en:"2/10 James St, Fortitude Valley", q:"Fatcow on James St, 10 James Street, Fortitude Valley", ord:"프라임 스테이크 + 사이드·시즈널 요리. <b>12/15 19:15 · 2인 예약 확정</b> (예약자 Samuel Kim · 예약번호 <b>#4GLR7T4B79KP</b>) — 카드 등록 없이 잡혔고 <b>24시간 전까지 취소 통보</b>. 캥거루 포인트 절벽에서 우버 6분, 호텔까지 도보 18분.", when:"DAY 2 저녁 19:15", book:"확정 #4GLR7T4B79KP"},
     {c:"gc", tag:"Ocean-view pan Asian", nm:"Rick Shores", en:"3/43 Goodwin Tce, Burleigh Heads", q:"Rick Shores, Burleigh Heads", ord:"시그니처 <b>모튼베이 버그 롤</b>(부채새우 번)은 무조건 + 사시미·커리. 파도 바로 앞이라 창가석이 핵심.", when:"DAY 3 점심", book:"OpenTable 예약 필수"},
     {c:"bne", tag:"Greek · poolside", nm:"Hellenika @ The Calile", en:"48 James St, Fortitude Valley", q:"Hellenika, The Calile Hotel, James St", ord:"그리스식 양고기·문어 구이 + 메제 여러 개 나눠 먹기 + 화이트 와인. 호텔 수영장 옆 리조트 분위기.", when:"DAY 4 점심", book:"예약 권장"},
-    {c:"bne", tag:"Steakhouse · 검토 중", nm:"브리즈번 스테이크하우스 (후보 3곳)", en:"Rothwell's · Walter's · Black Hide", q:"steakhouse Brisbane CBD", ord:"<b>The Summit은 최근 후기가 아쉬워 빼기로</b> 했어요. DAY 4(12.17) 저녁은 시내 스테이크하우스로 바꿀 예정 — <b>Rothwell's Bar &amp; Grill · Walter's Steakhouse · Black Hide</b> 중에서 고르는 중이에요. (<b>Fatcow는 12/15 저녁으로 확정</b>) 정해지면 예약할게요.", when:"DAY 4 저녁 · 변경 예정", book:"미정"},
+    {c:"bne", tag:"Malaysian · 로티 & 사테", nm:"Mamak 브리즈번", en:"Shop 7/89 Charlotte St, Brisbane City", q:"Mamak, 89 Charlotte St, Brisbane", ord:"시드니 Haymarket 본점과 같은 메뉴인데 <b>평일 저녁 웨이팅이 훨씬 적어요</b> — <b>로티 차나이</b>(커리 찍어 먹는 로티) + 치킨·소고기 사테 + 나시 르막, 디저트는 로티 티수. Riverside 선착장에서 도보 5~7분, 시청 라이트 쇼까지 도보 5분이라 DAY 4 저녁 동선에 딱 맞아요. (목요일 17:30~21:00 영업)", when:"DAY 4 저녁 19:30", book:"예약 없음 · 평일 대기 적음"},
     {c:"syd", tag:"Malaysian · 한국인 최애", nm:"Mamak", en:"15 Goulburn St, Haymarket", q:"Mamak, 15 Goulburn St, Haymarket", ord:"<b>로티 차나이</b>(커리 찍어 먹는 로티) + 치킨·소고기 사테 + 나시 르막, 디저트는 설탕 콘 모양 <b>로티 티수</b>.", when:"DAY 5 저녁", book:"예약 불가 · 웨이팅"},
     {c:"syd", tag:"Seafood market", nm:"시드니 피시마켓", en:"Blackwattle Bay, Pyrmont", q:"Sydney Fish Market, Blackwattle Bay", ord:"<b>시드니 록 오이스터</b> 한 다스 + 랍스터 회 + 킹프라운. 매장에서 사서 물가 테이블에서. 19:30 카바레 크루즈 3코스 디너 전이라 굴·회 위주로 가볍게. 2026년 1월 새 건물로 이전.", when:"DAY 6 크루즈 전 애피타이저", book:"매장별 영업시간"},
     {c:"syd", tag:"Brunch icon", nm:"bills Bondi", en:"79 Hall St, Bondi Beach", q:"bills Bondi, 79 Hall St", ord:"<b>리코타 핫케이크</b>(바나나·허니콤 버터) + 스크램블 에그 + 플랫화이트. 주말은 대기 각오.", when:"DAY 6 브런치", book:"주말 웨이팅"},
