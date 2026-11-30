@@ -951,29 +951,31 @@
     {
       key:"d1", label:"DAY 1", date:"12.14 MON", city:"bne", stay:"🏨 브리즈번 메리어트 (1/4박)",
       title:"시드니 경유 → 브리즈번, 강변 첫 저녁",
-      note:"✈ <b>08:20 시드니 도착 → 13:00 국내선 → 13:30 브리즈번.</b> 브리즈번은 서머타임이 없어 <b>시드니보다 1시간 느려요</b>. 밤 비행 직후라 첫날은 호텔 근처에서 가볍게 보내요.",
+      note:"✈ <b>08:20 시드니 도착 → 13:00 국내선 → 13:30 브리즈번.</b> 브리즈번은 서머타임이 없어 <b>시드니보다 1시간 느려요</b>. 밤 비행 직후라 첫날은 호텔 근처에서 가볍게 보내요. 🥂 호텔 <b>26층 Executive Lounge 이브닝 해피아워 17:30~19:30</b> — 스파클링·와인·맥주 + 카나페, 라운지 자체는 24시간 개방(플래티넘 + 동반 1인 무료).",
       stops:[
         {nomap:1, tm:"08:20", mode:"flight", nm:"시드니 공항 국제선(T1) 도착", q:"Sydney Airport T1 International Terminal", ds:"입국심사 → 짐 찾기 → 세관. 음식·약은 입국카드에 'Yes' 체크하고 신고"},
         {nomap:1, tm:"09:30", mode:"train", nm:"국내선 터미널로 환승", q:"Sydney Airport Domestic Terminal", ds:"콴타스는 T3, 버진·젯스타는 T2 · 같은 예약이면 T1 환승 카운터에서 짐 연결, 따로 끊었으면 짐 들고 T-버스·공항철도로 이동"},
         {nomap:1, tm:"13:00", mode:"flight", nm:"시드니 → 브리즈번 국내선", q:"Brisbane Airport", ds:"비행 1시간 30분 · 내리면 시계를 1시간 뒤로"},
         {tm:"13:30", mode:"start", nm:"브리즈번 공항 (BNE) 도착", mn:"브리즈번 공항", q:"Brisbane Airport Domestic Terminal", x:900, y:72, dir:"l", ds:"짐 찾고 Rideshare(우버) 승강장으로"},
         {tm:"14:30", mode:"car", nm:"브리즈번 메리어트 호텔", mn:"메리어트 · 숙소", q:BNE_H, en:"515 Queen St, Brisbane City", x:535, y:225, dir:"l", stay:1, c:{x:560,y:40}, ds:"우버 20~25분 · 체크인(15시 전이면 짐 먼저) 후 낮잠으로 밤 비행 회복"},
-        {tm:"17:30", mode:"walk", nm:"하워드 스미스 워프 · Felons 브루잉", mn:"하워드 스미스 워프", q:"Felons Brewing Co, Howard Smith Wharves", x:612, y:182, dir:"r", meal:"저녁", hero:1, ds:"호텔에서 도보 5분 · 스토리 브리지 바로 아래 강변 맥주홀 · 18:40 무렵 석양 보며 첫 저녁"},
-        {tm:"20:00", mode:"walk", nm:"리버워크 산책 → 호텔", q:BNE_H, x:535, y:225, dup:1, ds:"불 켜진 스토리 브리지를 보며 강변 산책 후 일찍 휴식"}
+        {tm:"17:30", mode:"walk", nm:"26층 Executive Lounge · 이브닝 해피아워", mn:"메리어트 26F 라운지", q:BNE_H, x:535, y:225, dup:1, ds:"숙소 엘리베이터로 26층 · 스파클링·와인·맥주 + 카나페 17:30~19:30 (라운지는 24시간) · 창밖으로 브리즈번 강과 스토리 브리지"},
+        {tm:"18:40", mode:"walk", nm:"하워드 스미스 워프 · 스토리 브리지 석양", mn:"하워드 스미스 워프", q:"Felons Brewing Co, Howard Smith Wharves", x:612, y:182, dir:"r", hero:1, ds:"호텔에서 도보 5분 · 스토리 브리지 바로 아래 강변 보행로 · 18:40 무렵 일몰을 보며 걷기"},
+        {tm:"19:15", mode:"walk", nm:"Felons 브루잉 · 강변 첫 저녁", mn:"Felons 저녁", q:"Felons Brewing Co, Howard Smith Wharves", x:612, y:182, dup:1, meal:"저녁", ds:"스토리 브리지 정면 강변 맥주홀 · 하우스 라거·IPA 샘플러 + 피자·바비큐 플래터 · 라운지 카나페로 가볍게 시작했으니 메인은 나눠 먹기"},
+        {tm:"21:00", mode:"walk", nm:"리버워크 산책 → 호텔", q:BNE_H, x:535, y:225, dup:1, ds:"불 켜진 스토리 브리지를 보며 강변 산책 후 일찍 휴식"}
       ]
     },
     {
       key:"d2", label:"DAY 2", date:"12.15 TUE", city:"bne", stay:"🏨 브리즈번 메리어트 (2/4박)",
-      title:"코알라 · 사우스뱅크 · 캥거루 포인트 석양",
-      note:"🚌 브리즈번 대중교통은 <b>버스·기차·페리·트램 전부 50센트</b>. 비자·마스터 컨택리스 카드(트래블카드 OK)를 <b>탈 때·내릴 때 모두 태그</b>하세요.",
+      title:"코알라 · 사우스뱅크 · 캥거루 포인트 석양 · Fatcow 디너",
+      note:"🚌 브리즈번 대중교통은 <b>버스·기차·페리·트램 전부 50센트</b>. 비자·마스터 컨택리스 카드(트래블카드 OK)를 <b>탈 때·내릴 때 모두 태그</b>하세요. 🥩 저녁 <b>19:15 Fatcow on James St 2인 예약 확정</b> — 예약번호 <b>#4GLR7T4B79KP</b> · 예약자 <b>Samuel Kim</b> · 카드 등록 없음 · <b>24시간 전까지 취소 통보</b>.",
       stops:[
         {tm:"08:30", mode:"start", nm:"브리즈번 메리어트", mn:"메리어트", q:BNE_H, x:535, y:225, dir:"l", stay:1, ds:"Queen St 버스 정류장까지 도보 10분"},
         {tm:"09:30", mode:"bus", nm:"론파인 코알라 보호구역", mn:"론파인 코알라", q:"Lone Pine Koala Sanctuary", x:60, y:556, dir:"r", hero:1, book:"입장권 온라인 예매", ds:"버스 430(Queen St)·445(Adelaide St) 약 40분 · 09:00 오픈 · 코알라 안기는 2024년 종료 → 코알라 가까이 보기 & 캥거루 먹이주기"},
         {tm:"12:30", mode:"bus", nm:"사우스뱅크 점심 & 스트리츠 비치", mn:"사우스뱅크", q:"Streets Beach, South Bank Parklands", x:365, y:535, dir:"r", meal:"점심", ds:"버스로 시내 복귀 · 리틀 스탠리 스트리트 식당가에서 점심 → 도심 속 무료 인공 해변 · 부겐빌레아 아치길(Grand Arbour) 산책"},
         {tm:"15:00", mode:"walk", nm:"퀸스 워프 · 스카이데크 전망", mn:"퀸스 워프", q:"Sky Deck, Queen's Wharf Brisbane", x:395, y:432, dir:"l", ds:"보행자 다리(네빌 보너 브리지)로 강 건너기 · 리조트 꼭대기 루프톱 전망대에서 시내 조망 (운영시간 확인)"},
         {tm:"17:45", mode:"car", nm:"캥거루 포인트 절벽 석양", mn:"캥거루 포인트 절벽", q:"Kangaroo Point Cliffs Lookout", x:615, y:350, dir:"r", hero:1, ds:"우버 10분 · 강 건너 시티 스카이라인을 정면으로 · 18:40 무렵 해 질 때가 하이라이트"},
-        {tm:"19:15", mode:"walk", nm:"Stanley · 리버뷰 광둥요리", mn:"Stanley 디너", q:"Stanley, Howard Smith Wharves", x:612, y:182, dir:"t", meal:"저녁", book:"예약 권장", ds:"스토리 브리지 보행로로 강 건너 도보 20분 · 헤리티지 건물 2층 리버뷰 · 로스트 덕 & 딤섬"},
-        {tm:"21:00", mode:"walk", nm:"호텔 복귀", q:BNE_H, x:535, y:225, dup:1, ds:"도보 5분"}
+        {tm:"19:15", mode:"car", nm:"Fatcow on James St 디너 (19:15 예약 확정)", mn:"Fatcow 디너", q:"Fatcow on James St, 10 James Street, Fortitude Valley", en:"2/10 James Street, Fortitude Valley QLD 4006", x:618, y:120, dir:"r", meal:"저녁", hero:1, book:"확정 #4GLR7T4B79KP", ds:"캥거루 포인트 절벽에서 우버 약 6분(3.5km) · 2인 · 예약자 Samuel Kim · 카드 등록 없음 · 24시간 전까지 취소 통보 · 프라임 스테이크 + 사이드"},
+        {tm:"21:00", mode:"walk", nm:"호텔 복귀 (도보 18분 / 우버 4분)", q:BNE_H, x:535, y:225, dup:1, ds:"제임스 스트리트에서 브리즈번 메리어트까지 도보 약 18분(1.3km) · 우버 타면 4분"}
       ]
     },
     {
@@ -1000,7 +1002,7 @@
         {tm:"14:30", mode:"bus", nm:"퀸 스트리트 몰 · 시티 보태닉 가든", mn:"퀸 스트리트 몰", q:"Queen Street Mall, Brisbane", x:455, y:300, dir:"r", ds:"백화점·브랜드 쇼핑 & 브리즈번 아케이드 · 강변 보태닉 가든 산책"},
         {tm:"16:00", mode:"walk", nm:"호텔 휴식", q:BNE_H, x:535, y:225, dup:1, ds:"짐 정리 · 수영장"},
         {tm:"17:45", mode:"car", nm:"마운트 쿠사 전망대 (석양 · 야경)", mn:"쿠사산 전망대", q:"Mt Coot-tha Summit Lookout", x:72, y:236, dir:"r", hero:1, ds:"우버 20분 · 브리즈번 전체가 내려다보이는 석양과 야경 · 일몰은 18:40 무렵"},
-        {nomap:1, tm:"19:15", mode:"car", nm:"시내 스테이크하우스 디너 (변경 예정)", meal:"저녁", book:"미정 · 후보 4곳", ds:"변경 예정 — The Summit은 최근 후기가 아쉬워 빼고, 브리즈번 시내 스테이크하우스(Rothwell's · Fatcow · Walter's · Black Hide) 중에서 고르는 중 · 쿠사산에서 우버 20분"},
+        {nomap:1, tm:"19:15", mode:"car", nm:"시내 스테이크하우스 디너 (변경 예정)", meal:"저녁", book:"미정 · 후보 3곳", ds:"변경 예정 — The Summit은 최근 후기가 아쉬워 빼고, 브리즈번 시내 스테이크하우스(Rothwell's · Walter's · Black Hide) 중에서 고르는 중(Fatcow는 12/15 저녁으로 확정) · 쿠사산에서 우버 20분"},
         {tm:"20:45", mode:"car", nm:"시청 크리스마스 라이트 쇼", mn:"시청 라이트 쇼", q:"King George Square, Brisbane", x:395, y:330, dir:"l", hero:1, ds:"킹 조지 스퀘어 · 12월 4~24일 매일 19:30~자정, 15분마다 시청 외벽 프로젝션 쇼 (무료)"},
         {tm:"21:30", mode:"walk", nm:"호텔 복귀", q:BNE_H, x:535, y:225, dup:1, ds:"도보 15분 / 우버 5분"}
       ]
@@ -1053,12 +1055,14 @@
     {
       key:"d8", label:"DAY 8", date:"12.21 MON", city:"syd", stay:"🏨 시드니 하버 메리어트 (1/2박)",
       title:"하버 호텔로 이동 · 왓슨스베이 · 오페라하우스 석양",
+      note:"🥂 <b>하버 메리어트 2층 Executive Lounge 이브닝 해피아워 17:30~19:30</b> — 와인·맥주·스피릿 + 카나페, 라운지는 <b>20:00 마감</b>(월~금 06:30~20:00), 플래티넘 + 동반 1인 무료. 한 잔 하고 18:45에 내려와 보태닉 가든 → 미세스 맥쿼리 석양(20시 무렵)으로 이어가요.",
       stops:[
         {tm:"10:00", mode:"start", nm:"메리턴 체크아웃", mn:"메리턴", q:SYD_M, x:300, y:330, dir:"l", ds:"우버로 서큘러 키까지 10분"},
         {tm:"10:20", mode:"car", nm:"시드니 하버 메리어트 (짐 맡기기)", mn:"하버 메리어트 · 숙소", q:SYD_H, en:"30 Pitt St, Sydney", x:402, y:232, dir:"l", stay:1, ds:"서큘러 키 바로 앞 · 체크인 전 짐 보관"},
         {tm:"11:00", mode:"ferry", nm:"왓슨스베이 · 갭 파크 & Doyles 점심", mn:"왓슨스베이", q:"Watsons Bay Wharf", x:858, y:216, dir:"b", meal:"점심", book:"Doyles 예약", hero:1, ds:"서큘러 키 → F9 페리 약 25분 · 남쪽 곶 갭 파크 절벽길 산책 → 해변 앞 Doyles에서 피시앤칩스·해산물"},
         {tm:"15:00", mode:"ferry", nm:"호텔 체크인 · 휴식", q:SYD_H, x:402, y:232, dup:1, ds:"하버뷰 객실이면 창밖이 오페라하우스"},
-        {tm:"18:00", mode:"walk", nm:"로열 보태닉 가든 산책", mn:"보태닉 가든", q:"Royal Botanic Garden Sydney", x:482, y:264, dir:"b", ds:"호텔에서 도보 10분 · 하버를 끼고 도는 정원길"},
+        {tm:"17:30", mode:"walk", nm:"2층 Executive Lounge · 이브닝 해피아워", mn:"하버 메리어트 2F 라운지", q:SYD_H, x:402, y:232, dup:1, ds:"와인·맥주·스피릿 + 카나페 17:30~19:30 · 라운지 20:00 마감 · 오페라하우스 쪽 창가 자리 요청"},
+        {tm:"18:45", mode:"walk", nm:"로열 보태닉 가든 산책", mn:"보태닉 가든", q:"Royal Botanic Garden Sydney", x:482, y:264, dir:"b", ds:"호텔에서 도보 10분 · 하버를 끼고 도는 정원길 · 해 질 무렵이라 노을빛"},
         {tm:"19:30", mode:"walk", nm:"미세스 맥쿼리 포인트 석양", mn:"미세스 맥쿼리 의자", q:"Mrs Macquarie's Chair", x:520, y:204, dir:"r", hero:1, ds:"오페라하우스와 하버브리지를 한 프레임에 · 20시 무렵 일몰 · 신혼 사진 명당"},
         {tm:"20:30", mode:"walk", nm:"허니문 디너 · Bennelong", mn:"오페라하우스 디너", q:"Bennelong, Sydney Opera House", x:432, y:196, dir:"t", meal:"저녁", book:"예약 필수", ds:"오페라하우스 돛 안의 레스토랑 · 예약 메모에 'Honeymoon' · 캐주얼하게는 Opera Bar"},
         {tm:"22:30", mode:"walk", nm:"호텔 복귀", q:SYD_H, x:402, y:232, dup:1, ds:"도보 7분"}
@@ -1104,8 +1108,10 @@
       "13:00":["1시간 30분","시드니 13:00 → 브리즈번 13:30 · 내리면 시계 1시간 뒤로"],
       "13:30":["—","국내선 도착 · 짐 찾고 라이드셰어(우버) 승강장으로"],
       "14:30":["우버 20~25분","체크인 15시부터 · 일찍 오면 짐만 맡기고 낮잠"],
-      "17:30":["도보 5분","스토리 브리지 아래 강변 맥주홀 · 18:40 무렵 석양"],
-      "20:00":["도보 5~10분","리버워크 산책 후 숙소 · 첫날은 일찍 휴식"]
+      "17:30":["호텔 26층","이브닝 해피아워 17:30~19:30 · 스파클링·와인·맥주 + 카나페 · 플래티넘 + 동반 1인 무료"],
+      "18:40":["도보 5분","스토리 브리지 아래 강변 보행로 · 18:40 무렵 일몰"],
+      "19:15":["도보 5분","Felons 브루잉 · 하우스 라거·IPA + 플래터 · 워크인 위주"],
+      "21:00":["도보 5~10분","리버워크 산책 후 숙소 · 첫날은 일찍 휴식"]
     },
     d2:{
       "08:30":["도보 10분","Queen St 버스 정류장 · 50센트 요금, 탈 때·내릴 때 태그"],
@@ -1113,8 +1119,8 @@
       "12:30":["버스 약 30분","시내 복귀 · 리틀 스탠리 St에서 점심"],
       "15:00":["도보 10분","네빌 보너 보행자 다리로 강 건너 · 루프톱 전망대"],
       "17:45":["우버 10분","강 건너 시티 스카이라인 정면 · 일몰 18:40"],
-      "19:15":["도보 20분","스토리 브리지 보행로 · 2층 리버뷰 창가석"],
-      "21:00":["도보 5분","숙소 복귀"]
+      "19:15":["우버 약 6분 (3.5km)","캥거루 포인트 → 제임스 스트리트 · 19:15 2인 예약 확정(카드 등록 없음, 24시간 전 취소 통보)"],
+      "21:00":["도보 약 18분(1.3km) · 우버 4분","호텔 복귀"]
     },
     d3:{
       "07:45":["도보 15분","호텔 → Central역 · Gold Coast(Varsity Lakes)행"],
@@ -1171,7 +1177,8 @@
       "10:20":["우버 10분","서큘러 키 바로 앞 · 체크인 전 짐 보관"],
       "11:00":["F9 페리 약 25분","서큘러 키 부두 출발 · 갭 파크 절벽길"],
       "15:00":["F9 페리 약 25분 + 도보 7분","하버뷰 객실이면 창밖이 오페라하우스"],
-      "18:00":["도보 10분","하버를 끼고 도는 정원길"],
+      "17:30":["호텔 2층","이브닝 해피아워 17:30~19:30 · 라운지 20:00 마감 · 와인·맥주·스피릿 + 카나페"],
+      "18:45":["도보 10분","하버를 끼고 도는 정원길 · 해 질 무렵 노을"],
       "19:30":["도보 15분","오페라하우스+하버브리지 한 프레임 · 일몰 20시"],
       "20:30":["도보 15분","오페라하우스 돛 안 · 예약 메모에 'Honeymoon'"],
       "22:30":["도보 7분","숙소 복귀"]
@@ -1208,7 +1215,7 @@
   var TRIP = [
     {d:"12.13", w:"SUN", c:"fly", tag:"출국", t:"인천 출발", s:"20:00 밤 비행 ✈"},
     {d:"12.14", w:"MON", c:"bne", tag:"BNE", t:"브리즈번 도착", s:"강변 첫 저녁", day:0},
-    {d:"12.15", w:"TUE", c:"bne", tag:"BNE", t:"코알라 · 사우스뱅크", s:"절벽 석양 · 광둥요리", day:1},
+    {d:"12.15", w:"TUE", c:"bne", tag:"BNE", t:"코알라 · 사우스뱅크", s:"절벽 석양 · Fatcow 스테이크", day:1},
     {d:"12.16", w:"WED", c:"gc", tag:"GOLD COAST", t:"골드코스트", s:"해변 · 벌리 · 쇼핑", day:2},
     {d:"12.17", w:"THU", c:"bne", tag:"BNE", t:"쇼핑 · 쿠사산", s:"시티캣 · 라이트 쇼", day:3},
     {d:"12.18", w:"FRI", c:"syd", tag:"→ SYD", t:"시드니 이동", s:"달링하버 · 야시장", day:4},
@@ -1221,10 +1228,10 @@
 
   var FOOD = [
     {c:"bne", tag:"River beer hall", nm:"Felons Brewing Co.", en:"Howard Smith Wharves, Brisbane", q:"Felons Brewing Co, Howard Smith Wharves", ord:"하우스 라거·IPA 샘플러 + 피자나 바비큐 플래터. 스토리 브리지 정면 강변 자리는 일찍 가야 있어요.", when:"DAY 1 저녁", book:"워크인 위주"},
-    {c:"bne", tag:"Cantonese · riverside", nm:"Stanley", en:"Howard Smith Wharves, Brisbane", q:"Stanley, Howard Smith Wharves", ord:"광둥식 로스트 덕 + 딤섬 모둠 + XO 소스 해산물. 예약할 때 2층 창가석 요청.", when:"DAY 2 저녁", book:"예약 권장"},
+    {c:"bne", tag:"Steakhouse · 예약확정", nm:"Fatcow on James St", en:"2/10 James St, Fortitude Valley", q:"Fatcow on James St, 10 James Street, Fortitude Valley", ord:"프라임 스테이크 + 사이드·시즈널 요리. <b>12/15 19:15 · 2인 예약 확정</b> (예약자 Samuel Kim · 예약번호 <b>#4GLR7T4B79KP</b>) — 카드 등록 없이 잡혔고 <b>24시간 전까지 취소 통보</b>. 캥거루 포인트 절벽에서 우버 6분, 호텔까지 도보 18분.", when:"DAY 2 저녁 19:15", book:"확정 #4GLR7T4B79KP"},
     {c:"gc", tag:"Ocean-view pan Asian", nm:"Rick Shores", en:"3/43 Goodwin Tce, Burleigh Heads", q:"Rick Shores, Burleigh Heads", ord:"시그니처 <b>모튼베이 버그 롤</b>(부채새우 번)은 무조건 + 사시미·커리. 파도 바로 앞이라 창가석이 핵심.", when:"DAY 3 점심", book:"OpenTable 예약 필수"},
     {c:"bne", tag:"Greek · poolside", nm:"Hellenika @ The Calile", en:"48 James St, Fortitude Valley", q:"Hellenika, The Calile Hotel, James St", ord:"그리스식 양고기·문어 구이 + 메제 여러 개 나눠 먹기 + 화이트 와인. 호텔 수영장 옆 리조트 분위기.", when:"DAY 4 점심", book:"예약 권장"},
-    {c:"bne", tag:"Steakhouse · 검토 중", nm:"브리즈번 스테이크하우스 (후보 4곳)", en:"Rothwell's · Fatcow · Walter's · Black Hide", q:"steakhouse Brisbane CBD", ord:"<b>The Summit은 최근 후기가 아쉬워 빼기로</b> 했어요. DAY 4(12.17) 저녁은 시내 스테이크하우스로 바꿀 예정 — <b>Rothwell's Bar &amp; Grill · Fatcow · Walter's Steakhouse · Black Hide</b> 중에서 고르는 중이에요. 정해지면 예약할게요.", when:"DAY 4 저녁 · 변경 예정", book:"미정"},
+    {c:"bne", tag:"Steakhouse · 검토 중", nm:"브리즈번 스테이크하우스 (후보 3곳)", en:"Rothwell's · Walter's · Black Hide", q:"steakhouse Brisbane CBD", ord:"<b>The Summit은 최근 후기가 아쉬워 빼기로</b> 했어요. DAY 4(12.17) 저녁은 시내 스테이크하우스로 바꿀 예정 — <b>Rothwell's Bar &amp; Grill · Walter's Steakhouse · Black Hide</b> 중에서 고르는 중이에요. (<b>Fatcow는 12/15 저녁으로 확정</b>) 정해지면 예약할게요.", when:"DAY 4 저녁 · 변경 예정", book:"미정"},
     {c:"syd", tag:"Malaysian · 한국인 최애", nm:"Mamak", en:"15 Goulburn St, Haymarket", q:"Mamak, 15 Goulburn St, Haymarket", ord:"<b>로티 차나이</b>(커리 찍어 먹는 로티) + 치킨·소고기 사테 + 나시 르막, 디저트는 설탕 콘 모양 <b>로티 티수</b>.", when:"DAY 5 저녁", book:"예약 불가 · 웨이팅"},
     {c:"syd", tag:"Seafood market", nm:"시드니 피시마켓", en:"Blackwattle Bay, Pyrmont", q:"Sydney Fish Market, Blackwattle Bay", ord:"<b>시드니 록 오이스터</b> 한 다스 + 랍스터 회 + 킹프라운. 매장에서 사서 물가 테이블에서. 19:30 카바레 크루즈 3코스 디너 전이라 굴·회 위주로 가볍게. 2026년 1월 새 건물로 이전.", when:"DAY 6 크루즈 전 애피타이저", book:"매장별 영업시간"},
     {c:"syd", tag:"Brunch icon", nm:"bills Bondi", en:"79 Hall St, Bondi Beach", q:"bills Bondi, 79 Hall St", ord:"<b>리코타 핫케이크</b>(바나나·허니콤 버터) + 스크램블 에그 + 플랫화이트. 주말은 대기 각오.", when:"DAY 6 브런치", book:"주말 웨이팅"},
@@ -1243,7 +1250,7 @@
   var APPS = [
     {k:"길찾기", nm:"구글 지도", d:"이 가이드의 모든 장소 링크가 연결돼요. 버스·기차·페리 실시간 시간표까지."},
     {k:"이동", nm:"우버 / DiDi", d:"공항 이동·밤 이동용. 한국 카드 등록 OK, 출국 전 로그인해두기."},
-    {k:"예약", nm:"OpenTable", d:"Rick Shores · Doyles · Stanley 등 레스토랑 예약. 메모에 'Honeymoon'."},
+    {k:"예약", nm:"OpenTable", d:"Rick Shores · Doyles 등 레스토랑 예약. 메모에 'Honeymoon'."},
     {k:"입국", nm:"Australian ETA", d:"출국 전 필수 전자여행허가. 여권 칩 스캔 + 셀카로 신청, A$20."},
     {k:"대중교통", nm:"MyTransLink · Opal Travel", d:"브리즈번·시드니 노선 조회. 결제는 컨택리스 카드로 태그하면 끝."},
     {k:"날씨", nm:"BOM Weather", d:"호주 기상청 공식 앱. 자외선 지수와 소나기 예보가 정확해요."}
