@@ -994,15 +994,15 @@
     },
     {
       key:"d4", label:"DAY 4", date:"12.17 THU", city:"bne", stay:"🏨 브리즈번 메리어트 (4/4박)",
-      title:"시티캣 · 제임스 스트리트 · 쿠사산 야경",
+      title:"뉴팜 · 제임스 스트리트 · 시티캣 야경",
       stops:[
         {tm:"08:30", mode:"start", nm:"브리즈번 메리어트", mn:"메리어트", q:BNE_H, x:535, y:225, dir:"l", stay:1, ds:"Howard Smith Wharves 선착장까지 도보 5분"},
         {tm:"09:00", mode:"ferry", nm:"시티캣 → 뉴팜 파크 & 브런치", mn:"뉴팜 파크", q:"New Farm Park, Brisbane", x:780, y:196, dir:"t", meal:"브런치", ds:"강 위를 달리는 시티캣(50센트) 약 10분 · 강변 공원 산책 → 뉴팜 동네 카페에서 브런치 (베이커리 Chouquette 추천)"},
         {tm:"11:00", mode:"walk", nm:"제임스 스트리트 쇼핑 & Hellenika 점심", mn:"제임스 스트리트", q:"James Street, Fortitude Valley", x:686, y:108, dir:"l", meal:"점심", book:"Hellenika 예약", ds:"도보 20분 / 우버 5분 · 130여 개 부티크가 모인 브리즈번 대표 쇼핑 거리 · 점심은 The Calile 호텔 풀사이드 그리스 식당 Hellenika"},
         {tm:"14:30", mode:"bus", nm:"퀸 스트리트 몰 · 시티 보태닉 가든", mn:"퀸 스트리트 몰", q:"Queen Street Mall, Brisbane", x:455, y:300, dir:"r", ds:"백화점·브랜드 쇼핑 & 브리즈번 아케이드 · 강변 보태닉 가든 산책"},
         {tm:"16:00", mode:"walk", nm:"호텔 휴식", q:BNE_H, x:535, y:225, dup:1, ds:"짐 정리 · 수영장"},
-        {tm:"17:45", mode:"car", nm:"마운트 쿠사 전망대 (석양 · 야경)", mn:"쿠사산 전망대", q:"Mt Coot-tha Summit Lookout", x:72, y:236, dir:"r", hero:1, ds:"우버 20분 · 브리즈번 전체가 내려다보이는 석양과 야경 · 일몰은 18:40 무렵"},
-        {nomap:1, tm:"19:15", mode:"car", nm:"시내 스테이크하우스 디너 (변경 예정)", meal:"저녁", book:"미정 · 후보 3곳", ds:"변경 예정 — The Summit은 최근 후기가 아쉬워 빼고, 브리즈번 시내 스테이크하우스(Rothwell's · Walter's · Black Hide) 중에서 고르는 중(Fatcow는 12/15 저녁으로 확정) · 쿠사산에서 우버 20분"},
+        {tm:"17:45", mode:"ferry", nm:"시티캣 페리 선셋 & 야경 투어", mn:"시티캣 야경", q:"South Bank Ferry Terminal, Brisbane", x:365, y:535, dir:"r", hero:1, ds:"호텔 도보 5분 Howard Smith Wharves 또는 Riverside 선착장 승선(50센트) → 사우스뱅크·테네리프 등 강변 정류장을 오가며 2층 야외석에서 일몰(18:40)과 스토리 브리지·시티 야경 감상 (불림바 선착장은 12월 중순까지 공사 가능성 있어 제외)"},
+        {nomap:1, tm:"19:15", mode:"car", nm:"시내 스테이크하우스 디너 (변경 예정)", meal:"저녁", book:"미정 · 후보 3곳", ds:"변경 예정 — The Summit은 최근 후기가 아쉬워 빼고, 브리즈번 시내 스테이크하우스(Rothwell's · Walter's · Black Hide) 중에서 고르는 중(Fatcow는 12/15 저녁으로 확정) · 시티캣 하선(Riverside/North Quay) 후 도보·우버 이동"},
         {tm:"20:45", mode:"car", nm:"시청 크리스마스 라이트 쇼", mn:"시청 라이트 쇼", q:"King George Square, Brisbane", x:395, y:330, dir:"l", hero:1, ds:"킹 조지 스퀘어 · 12월 4~24일 매일 19:30~자정, 15분마다 시청 외벽 프로젝션 쇼 (무료)"},
         {tm:"21:30", mode:"walk", nm:"호텔 복귀", q:BNE_H, x:535, y:225, dup:1, ds:"도보 15분 / 우버 5분"}
       ]
@@ -1138,8 +1138,8 @@
       "11:00":["도보 20분 · 우버 5분","130여 개 부티크 · Hellenika 점심"],
       "14:30":["버스 약 10분","백화점·아케이드 쇼핑 · 강변 보태닉 가든 산책"],
       "16:00":["도보 10분","짐 정리 · 수영장"],
-      "17:45":["우버 20분","브리즈번 전경 석양·야경 · 일몰 18:40"],
-      "19:15":["우버 20분","The Summit 대신 시내 스테이크하우스로 변경 검토 중"],
+      "17:45":["도보 5분 · 시티캣 50센트","Howard Smith Wharves·Riverside 승선 → 사우스뱅크·테네리프 강변 순환 · 2층 야외석, 일몰 18:40"],
+      "19:15":["하선 후 도보·우버","시티캣 하선(Riverside/North Quay) → 시내 스테이크하우스(후보 3곳)"],
       "20:45":["도보·우버 5분","12/4~24일 매일 19:30~자정, 15분마다 (무료)"],
       "21:30":["도보 15분 · 우버 5분","숙소 복귀"]
     },
@@ -1219,7 +1219,7 @@
     {d:"12.14", w:"MON", c:"bne", tag:"BNE", t:"브리즈번 도착", s:"강변 첫 저녁", day:0},
     {d:"12.15", w:"TUE", c:"bne", tag:"BNE", t:"코알라 · 사우스뱅크", s:"절벽 석양 · Fatcow 스테이크", day:1},
     {d:"12.16", w:"WED", c:"gc", tag:"GOLD COAST", t:"골드코스트", s:"해변 · 벌리 · 쇼핑", day:2},
-    {d:"12.17", w:"THU", c:"bne", tag:"BNE", t:"쇼핑 · 쿠사산", s:"시티캣 · 라이트 쇼", day:3},
+    {d:"12.17", w:"THU", c:"bne", tag:"BNE", t:"쇼핑 · 시티캣 야경", s:"뉴팜 · 라이트 쇼", day:3},
     {d:"12.18", w:"FRI", c:"syd", tag:"→ SYD", t:"시드니 이동", s:"달링하버 · 야시장", day:4},
     {d:"12.19", w:"SAT", c:"syd", tag:"SYD", t:"본다이 · 피시마켓", s:"해안길 · 카바레 크루즈", day:5},
     {d:"12.20", w:"SUN", c:"syd", tag:"SYD", t:"브런치 → 블루마운틴", s:"선셋+별밤 투어", day:6},
