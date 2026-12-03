@@ -855,7 +855,7 @@
           <li><span class="fd">12.13 일</span><span class="fr">20:00 인천 → 08:20 시드니 (+1일)</span><span class="fx">밤 비행 약 10시간 20분 · 기내에서 최대한 자두기</span></li>
           <li><span class="fd">12.14 월</span><span class="fr">13:00 시드니 T2 → 13:30 브리즈번</span><span class="fx">버진오스트레일리아 VA943 · 일반석 · 기내식 불포함 · PNR OBDPKV · 트립닷컴 예약번호 1400825171015425 · <b>위탁수하물 1인 23kg 1개 포함</b> · 비행 1시간 30분 (브리즈번이 1시간 느림)</span></li>
           <li><span class="fd">12.18 금</span><span class="fr">12:05 브리즈번(BNE) → 14:40 시드니(SYD)</span><span class="fx">버진오스트레일리아 VA946 · 일반석 · 좌석 20D 이수연 · 20E 김성현 · <b>위탁수하물 1인 23kg 1개</b> + 휴대 8kg·개인물품 1개 포함 · 트립닷컴 예약번호 1400825171015425 · 비행 1시간 35분 (시드니가 1시간 빠름)</span></li>
-          <li><span class="fd">12.23 수</span><span class="fr">10:20 시드니 → 19:00 인천</span><span class="fx">약 10시간 40분 · 07:20까지 공항 도착</span></li>
+          <li><span class="fd">12.23 수</span><span class="fr">10:20 시드니 → 19:00 인천</span><span class="fx"><b>대한항공 KE404</b> · 일반석(Q) · 좌석 <b>42H · 42J</b> · 예약번호 <b>D76KCY</b> · e-티켓 180-2253261335 / 180-2253261336 · 약 10시간 40분 · 07:20까지 공항 도착</span></li>
         </ul>
         <div class="flag"><b>시차 —</b> 한국 기준 <b>브리즈번 +1시간</b>, <b>시드니 +2시간</b>(서머타임). 시드니는 해가 <b>20시 무렵</b>에 져서 저녁이 길어요.</div>
       </div>
@@ -1086,12 +1086,12 @@
     {
       key:"d10", label:"DAY 10", date:"12.23 WED", city:"syd", stay:"✈ 귀국일",
       title:"굿바이 시드니 · 귀국",
-      note:"✈ <b>10:20 출발 → 07:20까지 공항 도착(3시간 전).</b> 택스리펀(TRS)은 출국심사 뒤 TRS 창구에서, 액체·큰 물건은 <b>체크인 전에</b> 먼저 보여줘야 해요. TRS는 출발 30분 전 마감.",
+      note:"✈ <b>대한항공 KE404 · 10:20 시드니 출발 → 19:00 인천 도착(약 10시간 40분).</b> 좌석 <b>42H · 42J</b>, 예약번호 <b>D76KCY</b>, 출국편과 같은 e-티켓(180-2253261335/336). <b>07:20까지 공항 도착(3시간 전).</b> 택스리펀(TRS)은 출국심사 뒤 TRS 창구에서, 액체·큰 물건은 <b>체크인 전에</b> 먼저 보여줘야 해요. TRS는 출발 30분 전 마감.",
       stops:[
         {tm:"06:30", mode:"start", nm:"시드니 하버 메리어트 체크아웃", mn:"하버 메리어트", q:SYD_H, x:402, y:232, dir:"r", stay:1, ds:"전날 밤 익스프레스 체크아웃 요청해두기"},
         {tm:"07:15", mode:"train", nm:"시드니 공항 국제선 T1", mn:"시드니 공항 T1", q:"Sydney Airport International Terminal T1", x:540, y:568, dir:"r", fin:1, ds:"서큘러 키역 → 공항철도 International역 약 20분 (역 이용료 포함 A$23 안팎) 또는 우버 25~30분"},
-        {nomap:1, tm:"10:20", mode:"flight", nm:"시드니 → 인천", q:"Sydney Airport International Terminal T1", ds:"약 10시간 40분 비행"},
-        {nomap:1, tm:"19:00", mode:"flight", nm:"인천공항 도착 🎉", q:"Incheon International Airport", ds:"신혼여행 끝, 신혼 시작! 수고했어요"}
+        {nomap:1, tm:"10:20", mode:"flight", nm:"시드니 → 인천 (대한항공 KE404)", q:"Sydney Airport International Terminal T1", ds:"대한항공 KE404 · 좌석 42H·42J · 약 10시간 40분 비행 · 오토체크인 신청완료(출발 24시간 전 자동 체크인)"},
+        {nomap:1, tm:"19:00", mode:"flight", nm:"인천공항 도착 🎉 (KE404)", q:"Incheon International Airport", ds:"대한항공 KE404 · 19:00 인천 T2 도착 · 신혼여행 끝, 신혼 시작! 수고했어요"}
       ]
     }
   ];
@@ -1197,7 +1197,7 @@
     d10:{
       "06:30":["—","전날 밤 익스프레스 체크아웃 요청해두기"],
       "07:15":["공항철도 약 20분 · 우버 25~30분","서큘러 키역 → International · A$23 안팎(역 이용료 포함)"],
-      "10:20":["10시간 40분","시드니 10:20 → 인천 19:00"],
+      "10:20":["10시간 40분","대한항공 KE404 · 시드니 10:20 → 인천 19:00 · 좌석 42H·42J"],
       "19:00":["—","수고했어요 🎉"]
     }
   };
@@ -1225,7 +1225,7 @@
     {d:"12.20", w:"SUN", c:"syd", tag:"SYD", t:"브런치 → 블루마운틴", s:"선셋+별밤 투어", day:6},
     {d:"12.21", w:"MON", c:"syd", tag:"SYD", t:"왓슨스베이", s:"오페라하우스 디너", day:7},
     {d:"12.22", w:"TUE", c:"syd", tag:"SYD", t:"맨리 · 쇼핑", s:"Mr Wong 17:45 · 하버 야경", day:8},
-    {d:"12.23", w:"WED", c:"fly", tag:"귀국", t:"시드니 출발", s:"10:20 → 19:00 인천", day:9}
+    {d:"12.23", w:"WED", c:"fly", tag:"귀국", t:"시드니 출발", s:"KE404 · 10:20 → 19:00 인천", day:9}
   ];
 
   var FOOD = [
